@@ -1,0 +1,132 @@
+/* Reseteo básico y tipografía del sistema (Carga instantánea) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+    color: #222222;
+    background-color: #7EA8BE;
+    padding: 2rem 1rem;
+}
+
+/* Contenedor minimalista centrado */
+.content-container {
+    max-width: 680px;
+    margin: 0 auto;
+    background: #f6f0ed;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Encabezados y Jerarquía (SEO) */
+header {
+    margin-bottom: 2rem;
+}
+
+.meta-category {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #777777;
+    margin-bottom: 0.5rem;
+}
+
+h1 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+    color: #28536b;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.author {
+    font-size: 1.1rem;
+    color: #444444;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #666666;
+    margin-top: 0.5rem;
+}
+
+h2 {
+    font-size: 1.4rem;
+    color: #111111;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+/* Párrafos y Listas */
+p {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+    text-align: left;
+}
+
+ul {
+    margin-bottom: 1.5rem;
+    padding-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.8rem;
+    font-size: 1.05rem;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #eeeeee;
+    margin: 2rem 0;
+}
+
+/* Bloque destacado para el Glosario (Cita) */
+.glossary-box {
+    background-color: #f4f4f5;
+    border-left: 4px solid #111111;
+    padding: 1.5rem;
+    margin: 2.5rem 0;
+}
+
+.glossary-box h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+    color: #111111;
+}
+
+.glossary-box p {
+    margin-bottom: 0;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+/* Pie de página */
+.source-info {
+    font-size: 0.9rem;
+    color: #777777;
+    line-height: 1.5;
+}
+
+/* Adaptación para pantallas pequeñas (Celulares) */
+@media (max-width: 480px) {
+    body {
+        padding: 0;
+    }
+    .content-container {
+        padding: 1.5rem;
+        border-radius: 0;
+        box-shadow: none;
+    }
+    h1 {
+        font-size: 1.75rem;
+    }
+    h2 {
+        font-size: 1.25rem;
+    }
+}
